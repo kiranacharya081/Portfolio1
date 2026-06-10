@@ -14,13 +14,16 @@
 <nav>
     <div class="logo">KIRAN</div>
 
-    <ul>
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
+    <!-- Hamburger -->
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+    <ul id="navLinks">
+        <li><a href="#home" onclick="closeMenu()">Home</a></li>
+        <li><a href="#about" onclick="closeMenu()">About</a></li>
+        <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+        <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+        <li><a href="#education" onclick="closeMenu()">Education</a></li>
+        <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
     </ul>
 </nav>
 </header>
@@ -33,8 +36,7 @@
         <h1>Kiran</h1>
 
         <p>
-            A BSc CSIT student at Kathford College learning Web Development,
-            Programming, Linux Systems and Database Management.
+            BSc CSIT student learning Web Development, Programming, and Databases.
         </p>
 
         <a href="#contact" class="btn">Contact Me</a>
@@ -52,48 +54,35 @@
 
 <div class="about">
 <p>
-My name is Kiran and I am currently studying BSc CSIT at Kathford College.
-I am interested in web development, software development and problem solving.
-</p>
-
-<br>
-
-<p>
-I am continuously improving my skills through practice and projects.
-My goal is to become a professional software developer.
+I am a BSc CSIT student interested in web development and programming.
 </p>
 </div>
 </section>
 
 <!-- SKILLS -->
 <section id="skills">
-<h2 class="title">Skills & Learning</h2>
+<h2 class="title">Skills</h2>
 
 <div class="skills">
 
     <div class="skill-box">
         <h3>HTML</h3>
-        <p>Structure of web pages</p>
     </div>
 
     <div class="skill-box">
         <h3>CSS</h3>
-        <p>Styling and responsive design</p>
     </div>
 
     <div class="skill-box">
         <h3>C</h3>
-        <p>Basics of programming</p>
     </div>
 
     <div class="skill-box">
         <h3>C++</h3>
-        <p>OOP concepts</p>
     </div>
 
     <div class="skill-box">
         <h3>Python</h3>
-        <p>Basic programming knowledge</p>
     </div>
 
 </div>
@@ -107,17 +96,14 @@ My goal is to become a professional software developer.
 
     <div class="project">
         <h3>Coming Soon</h3>
-        <p>Future web development projects will appear here.</p>
     </div>
 
     <div class="project">
         <h3>Coming Soon</h3>
-        <p>Programming projects will be added later.</p>
     </div>
 
     <div class="project">
         <h3>Coming Soon</h3>
-        <p>More academic projects coming soon.</p>
     </div>
 
 </div>
@@ -128,38 +114,38 @@ My goal is to become a professional software developer.
 <h2 class="title">Education</h2>
 
 <div class="education">
-
 <h3>BSc CSIT</h3>
-<p>Kathford International College</p>
-<p>2024 - Present</p>
-
-<br>
-
-<h3>+2 Level</h3>
-<p>Kathmandu Model Secondary School</p>
-
+<p>Kathford College</p>
 </div>
 </section>
 
 <!-- CONTACT -->
 <section id="contact">
-<h2 class="title">Contact Me</h2>
+<h2 class="title">Contact</h2>
 
 <div class="contact">
-
 <form>
-<input type="text" placeholder="Enter Your Name">
-<input type="email" placeholder="Enter Your Email">
-<textarea rows="5" placeholder="Enter Your Message"></textarea>
-<button type="submit">Send Message</button>
+<input type="text" placeholder="Name">
+<input type="email" placeholder="Email">
+<textarea rows="5" placeholder="Message"></textarea>
+<button type="submit">Send</button>
 </form>
-
 </div>
 </section>
 
 <footer>
-<p>© 2026 Kiran | BSc CSIT Student</p>
+<p>© 2026 Kiran</p>
 </footer>
+
+<script>
+function toggleMenu(){
+    document.getElementById("navLinks").classList.toggle("show");
+}
+
+function closeMenu(){
+    document.getElementById("navLinks").classList.remove("show");
+}
+</script>
 
 </body>
 </html>
